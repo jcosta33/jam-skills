@@ -20,7 +20,7 @@ Each active parent independently checks the evidence, resolves what evidence can
 within its authority, and forwards only if still unresolved and material, skipping absent
 roles. Lower participants do not ask the user. Only the highest active participant opens
 a native picker: recommend the likeliest reading first, present meaningful alternatives,
-and allow free text. Do not repeat a pending question. A response disambiguates what to
+state what each reading would lead you to explain, and allow free text. Do not repeat a pending question. A response disambiguates what to
 explain; it never authorizes resumption. If no picker is available, keep the underlying
 task paused, explain only supported context, and route to a capable parent or report the
 pending ambiguity. Do not ask in chat, guess, or treat silence or a default selection as
