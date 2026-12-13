@@ -1,0 +1,19 @@
+# History and decisions
+
+These skills derive from the MIT-licensed [jcosta33/skills](https://github.com/jcosta33/skills)
+catalog at commit `00c895500cf43fe0731b123c8f46123eaeceb46e`. Copyright and license are
+preserved in [LICENSE](../LICENSE). Historical records remain in the original repository:
+
+- [Decision archive](https://github.com/jcosta33/skills/tree/00c895500cf43fe0731b123c8f46123eaeceb46e/docs/adrs), including [manual-only skills](https://github.com/jcosta33/skills/blob/00c895500cf43fe0731b123c8f46123eaeceb46e/docs/adrs/0014-every-skill-manual-only.md), [micro-skill revisions](https://github.com/jcosta33/skills/blob/00c895500cf43fe0731b123c8f46123eaeceb46e/docs/adrs/0013-micro-skill-revisions-from-research.md), [WDYT proposal scope](https://github.com/jcosta33/skills/blob/00c895500cf43fe0731b123c8f46123eaeceb46e/docs/adrs/0016-wdyt-judges-any-open-proposal.md), and [second-pass evaluation](https://github.com/jcosta33/skills/blob/00c895500cf43fe0731b123c8f46123eaeceb46e/docs/adrs/0010-skills-measured-as-second-passes.md).
+- [Sources](https://github.com/jcosta33/skills/blob/00c895500cf43fe0731b123c8f46123eaeceb46e/docs/sources.md) and [evaluation archive](https://github.com/jcosta33/skills/tree/00c895500cf43fe0731b123c8f46123eaeceb46e/evals).
+- Proposal-gate records: [handoff](https://github.com/jcosta33/skills/blob/00c895500cf43fe0731b123c8f46123eaeceb46e/evals/proposal-gate/items/handoff.json), [onward](https://github.com/jcosta33/skills/blob/00c895500cf43fe0731b123c8f46123eaeceb46e/evals/proposal-gate/items/onward.json), [rearm](https://github.com/jcosta33/skills/blob/00c895500cf43fe0731b123c8f46123eaeceb46e/evals/proposal-gate/items/rearm.json), [sitrep](https://github.com/jcosta33/skills/blob/00c895500cf43fe0731b123c8f46123eaeceb46e/evals/proposal-gate/items/sitrep.json), with [results and methods](https://github.com/jcosta33/skills/tree/00c895500cf43fe0731b123c8f46123eaeceb46e/evals/proposal-gate).
+- [Second-pass handoff item](https://github.com/jcosta33/skills/blob/00c895500cf43fe0731b123c8f46123eaeceb46e/evals/second-pass/items/handoff.json) and [results and methods](https://github.com/jcosta33/skills/tree/00c895500cf43fe0731b123c8f46123eaeceb46e/evals/second-pass).
+
+## Migration decisions
+
+This catalog groups twelve operations by purpose in documentation while retaining flat,
+standalone packages and explicit invocation. Material owner decisions use evidence and existing
+authority first, then parent routing and a native picker; missing picker capability leaves an exact
+pending decision. The rules are repeated in affected packages so single-package installs work.
+Advice is not execution authority. These decisions supersede conflicting source instructions;
+the linked original records are unchanged. Links document provenance and are not runtime dependencies.
