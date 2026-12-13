@@ -1,8 +1,17 @@
 # Atomic skills
 
-Twelve portable, independently installable conversational skills. Invoke a skill by its ID;
-ordinary paraphrases do not select one. Each package contains its own instructions and a copy of the MIT license, and requires
-no sibling package. Inspect instructions before installing them.
+Use one skill for a single conversational task. For example, ask `$wdyt` to assess a
+proposal or `$sitrep` to check current progress. Invoke each skill by name using your
+client's syntax. Each package includes its instructions and MIT license.
+
+## Install
+
+Install the catalog globally or pick one skill.
+
+```sh
+npx skills add jcosta33/atomic-skills -g
+npx skills add jcosta33/atomic-skills --skill wdyt -g
+```
 
 ## Catalog
 
@@ -21,20 +30,17 @@ no sibling package. Inspect instructions before installing them.
 | Communication | [tldr](skills/tldr/SKILL.md) | Summarize decision essentials |
 | Communication | [handoff](skills/handoff/SKILL.md) | Prepare a successor brief |
 
-## Local installation and verification
+## Verify
 
-Copy any one package to a skill directory recognized by your client. For a disposable example:
+Run `python3 tests/verify_catalog.py` to check the catalog, links, licenses and isolated
+package copies. Use the [picker scenarios](tests/picker-scenarios.md) to check behavior
+in a client. See [history](docs/HISTORY.md) for provenance and [LICENSE](LICENSE) for terms.
 
-```sh
-install_root=$(mktemp -d)
-mkdir -p "$install_root/skills"
-cp -R skills/wdym "$install_root/skills/"
-cat "$install_root/skills/wdym/SKILL.md"
-rm -r "$install_root"
-python3 tests/verify_catalog.py
-```
+## Related catalogs
 
-The verification copies each package separately into disposable roots and validates the copies,
-including each package license against the root LICENSE.
-It checks packaging, not client invocation or picker behavior. See [scenario walkthroughs](tests/picker-scenarios.md).
-The [history](docs/HISTORY.md) records provenance and decisions. Licensed under [MIT](LICENSE).
+Each catalog works independently.
+
+| Catalog | Use | Install |
+| --- | --- | --- |
+| [workflow-skills](https://github.com/jcosta33/workflow-skills) | Repeatable procedures for design, review and coordinating agents. | `npx skills add jcosta33/workflow-skills -g` |
+| [corpus-skills](https://github.com/jcosta33/corpus-skills) | Durable Markdown specs, audits, research and campaign plans. | `npx skills add jcosta33/corpus-skills -g` |
