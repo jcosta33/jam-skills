@@ -12,3 +12,7 @@ These are expected walkthroughs for a capable client, not claims of client execu
 - `stepback`: advice stops at the recommendation; authorized simplification preserves equivalent checks. A material owner choice blocking requested implementation is routed.
 - `rearm`: refresh state and continue authorized scope; route a material owner choice blocking resumption.
 - If instructions, recorded decisions, sources or observed state already settle a decision within existing authority, proceed without a picker. Route only a material unresolved owner choice.
+
+- `wdym`: two materially different readings remain after context lookup, with no project decision involved. Recommend the likeliest reading first and present the other in a picker; its answer selects what to explain, not permission to resume. Without a picker, remain paused, explain supported context and report the ambiguity or route to a capable parent.
+- A parent discovers an existing focused test or recorded decision that settles an evidence-resolvable issue within its authority; it resolves the issue and does not escalate. An unresolved material owner choice still goes upward.
+- `proper`: an authorized audit identifies an unrelated edit in its own scope, and reverting it requires owner permission. Preserve the edit and route the proposed revert through the picker; revert only after permission.

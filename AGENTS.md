@@ -1,15 +1,20 @@
 # Maintaining this catalog
 
-Keep every skill independently installable in `skills/<id>/`, with its folder name as its ID.
+Keep every skill independently installable in `skills/<id>/`, with its folder name as its ID
+and a byte-identical copy of the root MIT LICENSE inside each package.
 All skills are explicit-only: retain `disable-model-invocation: true` and
 `allow_implicit_invocation: false`, and require invocation by name. Keep instructions portable,
 short, and bounded by an observable stopping condition. Keep the README catalog current.
 
-For a material owner decision, consult evidence and existing authority first; route unresolved
-choices with evidence, alternatives, consequences and a recommendation through active parents.
-Only the highest active participant opens a native picker, with the recommendation first and free
-text allowed. Avoid duplicate questions and continue independent authorized work. If unavailable,
-route to a capable parent or report the exact pending decision; never infer approval from silence.
+For a material owner choice or materially unresolved referent, consult applicable instructions,
+recorded decisions, sources, tests and observed state; use existing authority first. Send the
+nearest active parent evidence, alternatives, consequences and a recommendation. Each active
+parent independently checks the evidence, resolves choices evidence can settle within its
+authority, and forwards only if still unresolved and material, skipping absent roles. Lower
+participants do not ask the user. Only the highest active participant opens a native picker,
+recommendation first and free text allowed. Do not repeat a pending question; continue independent
+authorized work where the skill permits. If no picker is available, route to a capable parent or
+report the exact pending decision; never infer approval from silence or a default selection.
 Maintain applicable decision instructions in each individual skill rather than a shared dependency.
 
 Run `python3 tests/verify_catalog.py` and `git diff --check` for catalog changes. Check the

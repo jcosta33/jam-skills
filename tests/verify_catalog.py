@@ -7,11 +7,12 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 IDS = set('wdym scout rearm wdyt advisor stepback proper whatsnext onward sitrep tldr handoff'.split())
-EXPECTED = {'SKILL.md', 'agents/openai.yaml'}
+EXPECTED = {'SKILL.md', 'agents/openai.yaml', 'LICENSE'}
 
 def check_package(package, name):
     files = {p.relative_to(package).as_posix() for p in package.rglob('*') if p.is_file()}
     assert files == EXPECTED, (name, files)
+    assert (package / 'LICENSE').read_bytes() == (ROOT / 'LICENSE').read_bytes(), name
     text = (package / 'SKILL.md').read_text(encoding='utf-8')
     parts = text.split('---\n', 2)
     assert len(parts) == 3 and parts[0] == '', name

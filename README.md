@@ -1,7 +1,7 @@
 # Atomic skills
 
 Twelve portable, independently installable conversational skills. Invoke a skill by its ID;
-ordinary paraphrases do not select one. Each package contains its own instructions and requires
+ordinary paraphrases do not select one. Each package contains its own instructions and a copy of the MIT license, and requires
 no sibling package. Inspect instructions before installing them.
 
 ## Catalog
@@ -34,6 +34,7 @@ rm -r "$install_root"
 python3 tests/verify_catalog.py
 ```
 
-The verification copies each package separately into disposable roots and validates the copies.
+The verification copies each package separately into disposable roots and validates the copies,
+including each package license against the root LICENSE.
 It checks packaging, not client invocation or picker behavior. See [scenario walkthroughs](tests/picker-scenarios.md).
 The [history](docs/HISTORY.md) records provenance and decisions. Licensed under [MIT](LICENSE).
