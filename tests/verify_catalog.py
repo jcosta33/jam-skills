@@ -10,9 +10,9 @@ IDS = set('wdym scout rearm wdyt advisor stepback proper whatsnext onward sitrep
 EXPECTED = {'SKILL.md', 'agents/openai.yaml'}
 
 def check_package(package, name):
-    files = {str(p.relative_to(package)) for p in package.rglob('*') if p.is_file()}
+    files = {p.relative_to(package).as_posix() for p in package.rglob('*') if p.is_file()}
     assert files == EXPECTED, (name, files)
-    text = (package / 'SKILL.md').read_text()
+    text = (package / 'SKILL.md').read_text(encoding='utf-8')
     parts = text.split('---\n', 2)
     assert len(parts) == 3 and parts[0] == '', name
     fields = {}
@@ -22,15 +22,16 @@ def check_package(package, name):
         fields[key] = value
     assert set(fields) == {'name', 'description', 'disable-model-invocation'}, (name, fields)
     assert fields['name'] == name and fields['description'], name
+    assert f'the user explicitly invokes {name}' in fields['description'], name
     assert fields['disable-model-invocation'] == 'true', name
-    assert (package / 'agents/openai.yaml').read_text() == 'policy:\n  allow_implicit_invocation: false\n', name
+    assert (package / 'agents/openai.yaml').read_text(encoding='utf-8') == 'policy:\n  allow_implicit_invocation: false\n', name
     assert not re.search(r'(?:\.\./|skills/[^\s)]+|/Volumes/|delivery-(?:coder|worker|lead|manager)|gpt-\d)', parts[2], re.I), name
 
 
 def main():
     skills = ROOT / 'skills'
     assert {p.name for p in skills.iterdir()} == IDS
-    readme = (ROOT / 'README.md').read_text()
+    readme = (ROOT / 'README.md').read_text(encoding='utf-8')
     links = re.findall(r'\]\((skills/[^)]+/SKILL\.md)\)', readme)
     assert len(links) == len(IDS) and {Path(x).parts[1] for x in links} == IDS
     assert all((ROOT / x).is_file() for x in links)

@@ -1,6 +1,6 @@
 ---
 name: sitrep
-description: Use only when explicitly invoked by name. Report where the work stands from live state.
+description: Use only when the user explicitly invokes sitrep. Report where the work stands from live state.
 disable-model-invocation: true
 ---
 

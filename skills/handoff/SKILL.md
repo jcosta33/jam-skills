@@ -1,6 +1,6 @@
 ---
 name: handoff
-description: Use only when explicitly invoked by name. Write a paste-ready brief for a fresh agent to continue the work.
+description: Use only when the user explicitly invokes handoff. Write a paste-ready brief for a fresh agent to continue the work.
 disable-model-invocation: true
 ---
 

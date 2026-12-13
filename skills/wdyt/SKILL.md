@@ -1,6 +1,6 @@
 ---
 name: wdyt
-description: Use only when explicitly invoked by name. Judge an open proposal and return a reasoned verdict; do not use for a finished answer or a question one check settles.
+description: Use only when the user explicitly invokes wdyt. Judge an open proposal and return a reasoned verdict; do not use for a finished answer or a question one check settles.
 disable-model-invocation: true
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: tldr
-description: Use only when explicitly invoked by name. Give only what matters to a decision, not a full explanation or document rewrite.
+description: Use only when the user explicitly invokes tldr. Give only what matters to a decision, not a full explanation or document rewrite.
 disable-model-invocation: true
 ---
 

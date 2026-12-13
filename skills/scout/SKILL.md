@@ -1,6 +1,6 @@
 ---
 name: scout
-description: Use only when explicitly invoked by name. Read a target end to end and report without changes.
+description: Use only when the user explicitly invokes scout. Read a target end to end and report without changes.
 disable-model-invocation: true
 ---
 

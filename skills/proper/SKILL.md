@@ -1,6 +1,6 @@
 ---
 name: proper
-description: Use only when explicitly invoked by name. Audit the change just made for shortcuts and unrequested scope, then fix the real cause.
+description: Use only when the user explicitly invokes proper. Audit the change just made for shortcuts and unrequested scope, then fix the real cause.
 disable-model-invocation: true
 ---
 
@@ -15,4 +15,13 @@ why in one line.
 List every change the user did not ask for, with `path:line`, marked keep (the request needs it) or
 revert. Preserve unrelated work while a keep/revert decision is unresolved. Revert only with authority, never by silence. If a material owner decision blocks an authorized fix or revert, use the decision route below.
 
-Before raising a decision, consult applicable instructions, recorded decisions, sources and observed state; use existing authority. Ask only if a material owner choice remains. Send the nearest active parent the evidence, meaningful alternatives and consequences, and your recommendation; each parent evaluates it and routes it upward through active roles, skipping absent ones. Only the highest active participant opens a native picker: recommend one option first, explain alternatives and consequences, and allow free text. Avoid duplicate or pending questions. Continue independent authorized work where this skill permits. If no picker is available, route to a capable parent or report the exact pending decision. Do not ask in chat, guess, or treat silence or a default selection as approval.
+Before raising a decision, consult applicable instructions, recorded decisions, sources
+and observed state; use existing authority. Ask only if a material owner choice remains.
+Send the nearest active parent the evidence, meaningful alternatives and consequences,
+and your recommendation; each parent evaluates it and routes it upward through active
+roles, skipping absent ones. Only the highest active participant opens a native picker:
+recommend one option first, explain alternatives and consequences, and allow free text.
+Avoid duplicate or pending questions. Continue independent authorized work where this
+skill permits. If no picker is available, route to a capable parent or report the exact
+pending decision. Do not ask in chat, guess, or treat silence or a default selection as
+approval.
