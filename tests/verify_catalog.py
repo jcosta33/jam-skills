@@ -36,7 +36,7 @@ def main():
     links = re.findall(r'\]\((skills/[^)]+/SKILL\.md)\)', readme)
     assert len(links) == len(IDS) and {Path(x).parts[1] for x in links} == IDS
     assert all((ROOT / x).is_file() for x in links)
-    with tempfile.TemporaryDirectory(prefix='atomic-skills-check-') as temp:
+    with tempfile.TemporaryDirectory(prefix='motif-skills-check-') as temp:
         for name in sorted(IDS):
             original = skills / name
             check_package(original, name)

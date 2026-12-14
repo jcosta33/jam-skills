@@ -1,4 +1,4 @@
-# Atomic skills
+# Motif skills
 
 Use one skill for a single conversational task. For example, ask `$wdyt` to assess a
 proposal or `$sitrep` to check current progress. Invoke each skill by name using your
@@ -9,8 +9,8 @@ client's syntax. Each package includes its instructions and MIT license.
 Install the catalog globally or pick one skill.
 
 ```sh
-npx skills add jcosta33/atomic-skills -g
-npx skills add jcosta33/atomic-skills --skill wdyt -g
+npx skills add jcosta33/motif-skills -g
+npx skills add jcosta33/motif-skills --skill wdyt -g
 ```
 
 ## Catalog
@@ -42,5 +42,5 @@ Each catalog works independently.
 
 | Catalog | Use | Install |
 | --- | --- | --- |
-| [workflow-skills](https://github.com/jcosta33/workflow-skills) | Repeatable procedures for design, review and coordinating agents. | `npx skills add jcosta33/workflow-skills -g` |
+| [arrangement-skills](https://github.com/jcosta33/arrangement-skills) | Repeatable procedures for design, review and coordinating agents. | `npx skills add jcosta33/arrangement-skills -g` |
 | [corpus-skills](https://github.com/jcosta33/corpus-skills) | Durable Markdown specs, audits, research and campaign plans. | `npx skills add jcosta33/corpus-skills -g` |

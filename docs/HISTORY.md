@@ -17,3 +17,7 @@ authority first, then parent routing and a native picker; missing picker capabil
 pending decision. The rules are repeated in affected packages so single-package installs work.
 Advice is not execution authority. These decisions supersede conflicting source instructions;
 the linked original records are unchanged. Links document provenance and are not runtime dependencies.
+
+## Motif skills
+
+The repository moved from `atomic-skills` to `motif-skills` to reflect the small, reusable tasks in this catalog. Skill IDs and invocation rules stay the same.
