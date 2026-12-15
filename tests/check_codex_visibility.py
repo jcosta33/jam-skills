@@ -31,4 +31,4 @@ with tempfile.TemporaryDirectory() as tmp:
     for name in IDS:
         if f'/{name}/SKILL.md' in prompt or f'explicitly invokes {name} by name' in prompt:
             raise SystemExit(f'Unexpected skill in initial prompt: {name}')
-    print(f'PASS: visible control and {len(IDS)} hidden Motifs in the initial Codex prompt')
+    print(f'PASS: visible control and {len(IDS)} hidden Jam skills in the initial Codex prompt')

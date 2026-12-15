@@ -32,3 +32,9 @@ procedure and MIT attribution are preserved.
 Keep a short description for installer compatibility and a named invocation
 guard in the body. Native controls govern selection where supported. Short
 descriptions only reduce metadata exposure in other clients.
+
+## Jam skills
+
+The catalog moved from `motif-skills` to `jam-skills` to name the activity of
+exploring ideas together. The `goon` skill became `riff` and now explores creative
+connections and variations while preserving the original intent.

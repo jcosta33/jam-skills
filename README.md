@@ -1,4 +1,4 @@
-# Motif skills
+# Jam skills
 
 Use one skill for a single conversational task. For example, ask `$wdyt` to assess a
 proposal or `$sitrep` to check current progress. Invoke each skill by name using your
@@ -9,8 +9,8 @@ client's syntax. Each package includes its instructions and MIT license.
 Install the catalog globally or pick one skill.
 
 ```sh
-npx skills add jcosta33/motif-skills -g
-npx skills add jcosta33/motif-skills --skill wdyt -g
+npx skills add jcosta33/jam-skills -g
+npx skills add jcosta33/jam-skills --skill wdyt -g
 ```
 
 ## Catalog
@@ -23,7 +23,7 @@ npx skills add jcosta33/motif-skills --skill wdyt -g
 | Understanding | [sowhat](skills/sowhat/SKILL.md) | Explain the impact |
 | Ideation | [idk](skills/idk/SKILL.md) | Develop an unclear idea together |
 | Ideation | [etc](skills/etc/SKILL.md) | Extend a list in kind |
-| Ideation | [goon](skills/goon/SKILL.md) | Develop one thought further |
+| Ideation | [riff](skills/riff/SKILL.md) | Creatively develop an idea |
 | Ideation | [whatif](skills/whatif/SKILL.md) | Explore a changed premise |
 | Ideation | [orelse](skills/orelse/SKILL.md) | Offer distinct alternatives |
 | Ideation | [steelman](skills/steelman/SKILL.md) | Make the strongest case for an idea |
@@ -46,7 +46,7 @@ npx skills add jcosta33/motif-skills --skill wdyt -g
 ## Invocation
 
 Name a skill explicitly using your client's syntax. For example, use `$idk`
-to explore a vague idea, `$etc` to extend a list or `$goon` to follow one thought.
+to explore a vague idea, `$etc` to extend a list or `$riff` to explore a promising idea.
 Use `$srsly` to reconsider a judgment and `$yousure` to verify the underlying facts.
 
 Each package requests manual invocation through
@@ -70,5 +70,5 @@ Each catalog works independently.
 
 | Catalog | Use | Install |
 | --- | --- | --- |
-| [arrangement-skills](https://github.com/jcosta33/arrangement-skills) | Repeatable procedures for design, review and coordinating agents. | `npx skills add jcosta33/arrangement-skills -g` |
+| [composition-skills](https://github.com/jcosta33/composition-skills) | Repeatable procedures for design, review and coordinating agents. | `npx skills add jcosta33/composition-skills -g` |
 | [corpus-skills](https://github.com/jcosta33/corpus-skills) | Durable Markdown specs, audits, research and campaign plans. | `npx skills add jcosta33/corpus-skills -g` |

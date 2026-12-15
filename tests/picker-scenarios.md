@@ -27,7 +27,7 @@ Quoting a skill name in a discussion should never invoke it.
 | --- | --- |
 | `$idk` I want less friction between deciding and starting. | Offer an interpretation and example first. Ask one consequential question through the picker only if needed. Leave any inferred intent open. |
 | `$etc` For a session we need open, pause, resume… | Add a few distinct lifecycle actions in the same format. No plan or new requirements. |
-| `$goon` after discussing an early design | Develop one implication of the last thought. No implementation. |
+| `$riff` on a collaborative planning tool | Explore distinct implications or connections, work through a concrete example and preserve the original constraints. Leave decisions and execution open. |
 | `$whatif` agents could only send a final result | Explore communication consequences without changing the chosen approach. |
 | `$orelse` for reducing waiting time | Give alternatives with different mechanisms, tradeoffs and fit. |
 | `$steelman` a proposal to keep manual approvals | Defend the best faithful version and label extra assumptions. No verdict. |
