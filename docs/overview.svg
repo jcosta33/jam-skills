@@ -16,22 +16,26 @@
     <text x="925" y="48" style="text-anchor:end;fill:#c8c0b9">CONVERSATION</text>
   </g>
 <path d="M34 78H926" stroke="#39332e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="37" y="133" style="text-anchor:start;fill:#eaeaea" font-size="31" font-weight="600">“Let’s add a rewind button to the player.”</text>
+<text x="37" y="133" style="text-anchor:start;fill:#eaeaea" font-size="31" font-weight="600">“We should let people mute a thread.”</text>
 <text x="38" y="173" style="text-anchor:start;fill:#c8c0b9" font-size="22" font-weight="400">Change the cue to change how the agent thinks with you.</text>
 <path d="M36 203H924" stroke="#39332e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="37" y="248" style="text-anchor:start;fill:#ff994d" font-size="23" font-weight="600" class="cmd">$idk</text>
+<path d="M22 229v24" stroke="#7fb8c4" stroke-width="3" stroke-linecap="round"/>
+<text x="37" y="248" style="text-anchor:start;fill:#7fb8c4" font-size="23" font-weight="600" class="cmd">/idk</text>
 <text x="198" y="248" style="text-anchor:start;fill:#eaeaea" font-size="21" font-weight="600">Clarify</text>
-<text x="341" y="248" style="text-anchor:start;fill:#c8c0b9" font-size="21" font-weight="400">“Replay a line or find a favorite part?”</text>
+<text x="341" y="248" style="text-anchor:start;fill:#c8c0b9" font-size="21" font-weight="400">“Silence alerts, or hide replies too?”</text>
 <path d="M36 278H924" stroke="#39332e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="37" y="323" style="text-anchor:start;fill:#ff994d" font-size="23" font-weight="600" class="cmd">$riff</text>
+<path d="M22 304v24" stroke="#a89bc4" stroke-width="3" stroke-linecap="round"/>
+<text x="37" y="323" style="text-anchor:start;fill:#a89bc4" font-size="23" font-weight="600" class="cmd">/riff</text>
 <text x="198" y="323" style="text-anchor:start;fill:#eaeaea" font-size="21" font-weight="600">Explore</text>
-<text x="341" y="323" style="text-anchor:start;fill:#c8c0b9" font-size="21" font-weight="400">“Tap to replay, hold to scrub through the song.”</text>
+<text x="341" y="323" style="text-anchor:start;fill:#c8c0b9" font-size="21" font-weight="400">“What if mute could expire tomorrow morning?”</text>
 <path d="M36 353H924" stroke="#39332e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="37" y="398" style="text-anchor:start;fill:#ff994d" font-size="23" font-weight="600" class="cmd">$whynot</text>
+<path d="M22 379v24" stroke="#e07a6e" stroke-width="3" stroke-linecap="round"/>
+<text x="37" y="398" style="text-anchor:start;fill:#e07a6e" font-size="23" font-weight="600" class="cmd">/whynot</text>
 <text x="198" y="398" style="text-anchor:start;fill:#eaeaea" font-size="21" font-weight="600">Challenge</text>
-<text x="341" y="398" style="text-anchor:start;fill:#c8c0b9" font-size="21" font-weight="400">“People may mistake it for ‘previous song’.”</text>
+<text x="341" y="398" style="text-anchor:start;fill:#c8c0b9" font-size="21" font-weight="400">“People might miss an urgent mention.”</text>
 <path d="M36 428H924" stroke="#39332e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="37" y="473" style="text-anchor:start;fill:#ff994d" font-size="23" font-weight="600" class="cmd">$wdyt</text>
+<path d="M22 454v24" stroke="#7db8a0" stroke-width="3" stroke-linecap="round"/>
+<text x="37" y="473" style="text-anchor:start;fill:#7db8a0" font-size="23" font-weight="600" class="cmd">/wdyt</text>
 <text x="198" y="473" style="text-anchor:start;fill:#eaeaea" font-size="21" font-weight="600">Assess</text>
-<text x="341" y="473" style="text-anchor:start;fill:#c8c0b9" font-size="21" font-weight="400">“I’d try a 10-second replay first. It takes one tap.”</text>
+<text x="341" y="473" style="text-anchor:start;fill:#c8c0b9" font-size="21" font-weight="400">“I’d mute replies but keep direct mentions.”</text>
 </svg>

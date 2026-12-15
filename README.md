@@ -4,7 +4,7 @@ Jam gives you short cues to steer an agent mid-conversation. Keep the same
 idea on the table and ask the agent to develop it, challenge it or make a
 recommendation. Each cue works on its own.
 
-![For the same rewind button proposal, idk clarifies intent, riff imagines a gesture, whynot identifies a risk and wdyt recommends a first version.](docs/overview.svg)
+![For the same thread muting proposal, idk clarifies intent, riff suggests a variation, whynot identifies a risk and wdyt recommends a first version.](docs/overview.svg)
 
 ## Try a cue
 
@@ -13,11 +13,11 @@ a cue on its own can refer to the conversation so far.
 
 | If you’re thinking… | Try… | What you get back |
 | --- | --- | --- |
-| Is there another way? | `$orelse` | Alternatives with different tradeoffs. |
-| What did we overlook? | `$gaps` | Missing pieces, why they matter and how to address them. |
-| I doubt that recommendation. | `$srsly` | A fresh look at the reasoning and a correction or defense. |
-| Is that claim actually true? | `$yousure` | A check of the underlying claims against sources or commands. |
-| What did we decide? | `$recap` | Decisions, reasons and open questions. |
+| Is there another way? | `/orelse` | Alternatives with different tradeoffs. |
+| What did we overlook? | `/gaps` | Missing pieces, why they matter and how to address them. |
+| I doubt that recommendation. | `/srsly` | A fresh look at the reasoning and a correction or defense. |
+| Is that claim actually true? | `/yousure` | A check of the underlying claims against sources or commands. |
+| What did we decide? | `/recap` | Decisions, reasons and open questions. |
 
 ## Install
 
@@ -69,4 +69,4 @@ Each catalog works independently.
 | Catalog | Use | Install |
 | --- | --- | --- |
 | [composition-skills](https://github.com/jcosta33/composition-skills) | Repeatable procedures for design, review and coordinating agents. | `npx skills add jcosta33/composition-skills -g` |
-| [corpus-skills](https://github.com/jcosta33/corpus-skills) | Durable Markdown specs, audits, research and campaign plans. | `npx skills add jcosta33/corpus-skills -g` |
+| [corpus-skills](https://github.com/jcosta33/corpus-skills) | Durable Markdown specs, audits, research and epics. | `npx skills add jcosta33/corpus-skills -g` |
