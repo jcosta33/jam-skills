@@ -6,7 +6,7 @@ import shutil
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-IDS = set('wdym scout rearm wdyt advisor stepback proper whatsnext onward sitrep tldr handoff'.split())
+IDS = set('wdym scout eli5 sowhat idk etc goon whatif orelse steelman wdyt whynot advisor gaps srsly stepback yousure proper whatsnext rearm onward sitrep tldr recap handoff'.split())
 EXPECTED = {'SKILL.md', 'agents/openai.yaml', 'LICENSE'}
 
 def check_package(package, name):
@@ -23,7 +23,11 @@ def check_package(package, name):
         fields[key] = value
     assert set(fields) == {'name', 'description', 'disable-model-invocation'}, (name, fields)
     assert fields['name'] == name and fields['description'], name
-    assert f'the user explicitly invokes {name}' in fields['description'], name
+    assert fields['description'].startswith('Manual only. '), name
+    assert len(fields['description']) <= 64, name
+    assert parts[2].strip().split('\n\n')[1] == (
+        f'Use only when the user explicitly invokes {name} by name. Otherwise stop.'
+    ), name
     assert fields['disable-model-invocation'] == 'true', name
     assert (package / 'agents/openai.yaml').read_text(encoding='utf-8') == 'policy:\n  allow_implicit_invocation: false\n', name
     assert not re.search(r'(?:\.\./|skills/[^\s)]+|/Volumes/|delivery-(?:coder|worker|lead|manager)|gpt-\d)', parts[2], re.I), name

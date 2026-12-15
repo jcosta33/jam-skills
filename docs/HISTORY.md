@@ -21,3 +21,14 @@ the linked original records are unchanged. Links document provenance and are not
 ## Motif skills
 
 The repository moved from `atomic-skills` to `motif-skills` to reflect the small, reusable tasks in this catalog. Skill IDs and invocation rules stay the same.
+
+## Conversational exploration and verification
+
+Added explicit prompts for developing, challenging and summarizing ideas.
+Moved the claim audit from Arrangement's `bulletproof` to Motif's `yousure`
+because its entire result is a conversational evidence check. The original
+procedure and MIT attribution are preserved.
+
+Keep a short description for installer compatibility and a named invocation
+guard in the body. Native controls govern selection where supported. Short
+descriptions only reduce metadata exposure in other clients.

@@ -1,10 +1,12 @@
 ---
 name: proper
-description: Use only when the user explicitly invokes proper. Audit the change just made for shortcuts and unrequested scope, then fix the real cause.
+description: Manual only. Audit and fix shortcuts.
 disable-model-invocation: true
 ---
 
 # Proper
+
+Use only when the user explicitly invokes proper by name. Otherwise stop.
 
 Judge the change from its diff, the commands run, and their output, never from the claim that it
 is done.

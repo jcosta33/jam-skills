@@ -1,10 +1,12 @@
 ---
 name: stepback
-description: Use only when the user explicitly invokes stepback. Question whether the current approach should exist before continuing it.
+description: Manual only. Question the whole approach.
 disable-model-invocation: true
 ---
 
 # Step back
+
+Use only when the user explicitly invokes stepback by name. Otherwise stop.
 
 Stop the current approach. State the goal it serves in one line.
 List what the current approach takes for granted. Answer with code or repository evidence: does

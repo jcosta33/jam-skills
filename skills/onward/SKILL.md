@@ -1,10 +1,12 @@
 ---
 name: onward
-description: Use only when the user explicitly invokes onward. Keep working to the stop condition without pausing for check-ins.
+description: Manual only. Continue to the stop condition.
 disable-model-invocation: true
 ---
 
 # Onward
+
+Use only when the user explicitly invokes onward by name. Otherwise stop.
 
 Restate the stop condition in one line, then continue the current task until it holds.
 Do not pause for progress check-ins or for permission the repository rules already grant.

@@ -1,10 +1,12 @@
 ---
 name: rearm
-description: Use only when the user explicitly invokes rearm. Refresh rules and working state, then resume the current task.
+description: Manual only. Refresh state and resume.
 disable-model-invocation: true
 ---
 
 # Rearm
+
+Use only when the user explicitly invokes rearm by name. Otherwise stop.
 
 Read the instructions that apply to the current workspace, the skills or campaign file they
 reference, and the user’s brief. Compare the current branch and uncommitted work to the actual

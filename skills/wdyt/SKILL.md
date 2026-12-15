@@ -1,10 +1,14 @@
 ---
 name: wdyt
-description: Use only when the user explicitly invokes wdyt. Judge an open proposal and return a reasoned verdict; do not use for a finished answer or a question one check settles.
+description: Manual only. Judge an open proposal.
 disable-model-invocation: true
 ---
 
 # WDYT
+
+Use only when the user explicitly invokes wdyt by name. Otherwise stop.
+
+Use for open proposals. Exclude finished answers and questions a single check settles.
 
 1. Treat the question as open, whether the user or you proposed it. Restate the proposal in its
    strongest form and the problem it solves, without anyone's preference for it, yours included.

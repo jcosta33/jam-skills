@@ -1,10 +1,12 @@
 ---
 name: handoff
-description: Use only when the user explicitly invokes handoff. Write a paste-ready brief for a fresh agent to continue the work.
+description: Manual only. Brief a successor.
 disable-model-invocation: true
 ---
 
 # Handoff
+
+Use only when the user explicitly invokes handoff by name. Otherwise stop.
 
 Answer in chat with one fenced, paste-ready prompt for an agent that cannot see this conversation;
 write no file. Focus it on what the user named. For a blind review, give the requirements, target revision,

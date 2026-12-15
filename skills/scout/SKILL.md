@@ -1,10 +1,12 @@
 ---
 name: scout
-description: Use only when the user explicitly invokes scout. Read a target end to end and report without changes.
+description: Manual only. Inspect a target read-only.
 disable-model-invocation: true
 ---
 
 # Scout
+
+Use only when the user explicitly invokes scout by name. Otherwise stop.
 
 Read-only: edit, commit, comment on, and file nothing.
 Read the target end to end (code, docs, issues, PRs, history as relevant) until you can explain it

@@ -1,10 +1,12 @@
 ---
 name: whatsnext
-description: Use only when the user explicitly invokes whatsnext. Recommend the single next step and why.
+description: Manual only. Recommend the next step.
 disable-model-invocation: true
 ---
 
 # What's next
+
+Use only when the user explicitly invokes whatsnext by name. Otherwise stop.
 
 From current repository, issue, and branch state, not memory, recommend the single highest-value
 next step: the step, its reason, what else it changes, and its stop condition.
