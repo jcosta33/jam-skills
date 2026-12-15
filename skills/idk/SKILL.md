@@ -1,12 +1,10 @@
 ---
 name: idk
-description: Manual only. Develop an unclear idea together.
+description: Develop an unclear idea together.
 disable-model-invocation: true
 ---
 
 # I don't know yet
-
-Use only when the user explicitly invokes idk by name. Otherwise stop.
 
 Start with the user's words and the problem behind them. Offer a concrete
 interpretation and a small example of what the idea could become. Separate what

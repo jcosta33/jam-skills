@@ -1,12 +1,10 @@
 ---
 name: eli5
-description: Manual only. Explain from first principles.
+description: Explain from first principles.
 disable-model-invocation: true
 ---
 
 # Explain it simply
-
-Use only when the user explicitly invokes eli5 by name. Otherwise stop.
 
 Explain the subject from first principles in ordinary language. Start from
 something familiar, walk through one concrete example and name the cause of

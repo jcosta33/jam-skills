@@ -1,12 +1,10 @@
 ---
 name: tldr
-description: Manual only. Summarize decision essentials.
+description: Summarize decision essentials.
 disable-model-invocation: true
 ---
 
 # TLDR
-
-Use only when the user explicitly invokes tldr by name. Otherwise stop.
 
 Keep only what changes a decision the user faces: outcome, required action, risk, cost, deadline,
 open choice, and the uncertainty that bears on it. Decision first; drop background, process, and

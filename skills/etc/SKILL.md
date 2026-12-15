@@ -1,12 +1,10 @@
 ---
 name: etc
-description: Manual only. Extend a list in kind.
+description: Extend a list in kind.
 disable-model-invocation: true
 ---
 
 # And so on
-
-Use only when the user explicitly invokes etc by name. Otherwise stop.
 
 Infer the pattern from the nearest list, its purpose and the surrounding constraints.
 Continue in the same voice, format and level of detail. Supply the requested count

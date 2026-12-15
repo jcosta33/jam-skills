@@ -1,12 +1,10 @@
 ---
 name: whynot
-description: Manual only. Argue against a proposal.
+description: Argue against a proposal.
 disable-model-invocation: true
 ---
 
 # Why not?
-
-Use only when the user explicitly invokes whynot by name. Otherwise stop.
 
 Make the strongest honest case against the proposal in context. Accept its goal
 for the sake of argument, then challenge the premise if that is the deeper problem.

@@ -1,12 +1,10 @@
 ---
-name: advisor
-description: Manual only. Get a blind second opinion.
+name: secondopinion
+description: Get a blind second opinion.
 disable-model-invocation: true
 ---
 
-# Advisor
-
-Use only when the user explicitly invokes advisor by name. Otherwise stop.
+# Second opinion
 
 Identify the question the user wants answered. Start one fresh advisor with independent context and a model capable of the reasoning the decision requires. If the available advisor would inherit this conversation or you cannot obtain an independent response, tell the user.
 

@@ -1,12 +1,10 @@
 ---
 name: whatif
-description: Manual only. Explore a changed premise.
+description: Explore a changed premise.
 disable-model-invocation: true
 ---
 
 # What if?
-
-Use only when the user explicitly invokes whatif by name. Otherwise stop.
 
 State the assumption that changes and what stays fixed. Follow the consequences
 from the immediate effect to the most important downstream effects. Include

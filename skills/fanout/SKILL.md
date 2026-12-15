@@ -1,12 +1,10 @@
 ---
-name: scout
-description: Manual only. Inspect a target read-only.
+name: fanout
+description: Inspect a target read-only.
 disable-model-invocation: true
 ---
 
-# Scout
-
-Use only when the user explicitly invokes scout by name. Otherwise stop.
+# Fan out
 
 Read-only: edit, commit, comment on, and file nothing.
 Read the target end to end (code, docs, issues, PRs, history as relevant) until you can explain it

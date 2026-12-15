@@ -38,3 +38,13 @@ descriptions only reduce metadata exposure in other clients.
 The catalog moved from `motif-skills` to `jam-skills` to name the activity of
 exploring ideas together. The `goon` skill became `riff` and now explores creative
 connections and variations while preserving the original intent.
+
+## Short cues and native invocation controls
+
+`advisor` became `secondopinion`, `rearm` became `catchup` and `scout` became
+`fanout`. The Section Lead now checks for shortcuts and unrelated changes
+during inspection, so Jam retired `proper`.
+
+This replaces the earlier body guard. Clients select a skill before reading its
+instructions. Keep the description short, set both native controls and start
+the body with the task. Clients that ignore those controls may still suggest skills.

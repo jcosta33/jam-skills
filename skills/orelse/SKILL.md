@@ -1,12 +1,10 @@
 ---
 name: orelse
-description: Manual only. Offer distinct alternatives.
+description: Offer distinct alternatives.
 disable-model-invocation: true
 ---
 
 # Or else?
-
-Use only when the user explicitly invokes orelse by name. Otherwise stop.
 
 Identify the outcome and hard constraints behind the current proposal. Offer
 two or three approaches that reach the same outcome by different mechanisms.

@@ -1,12 +1,10 @@
 ---
 name: sowhat
-description: Manual only. Explain the impact.
+description: Explain the impact.
 disable-model-invocation: true
 ---
 
 # So what?
-
-Use only when the user explicitly invokes sowhat by name. Otherwise stop.
 
 Find the claim or result in the preceding exchange and the decision it could
 affect. Explain the shortest causal path to a consequence for this user or

@@ -1,12 +1,10 @@
 ---
 name: recap
-description: Manual only. Recover decisions and open questions.
+description: Recover decisions and open questions.
 disable-model-invocation: true
 ---
 
 # Recap
-
-Use only when the user explicitly invokes recap by name. Otherwise stop.
 
 Reconstruct the discussion from the available conversation. Follow changes of
 mind and let each later decision supersede its predecessor. Retain a reversal

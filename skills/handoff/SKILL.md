@@ -1,12 +1,10 @@
 ---
 name: handoff
-description: Manual only. Brief a successor.
+description: Brief a successor.
 disable-model-invocation: true
 ---
 
 # Handoff
-
-Use only when the user explicitly invokes handoff by name. Otherwise stop.
 
 Answer in chat with one fenced, paste-ready prompt for an agent that cannot see this conversation;
 write no file. Focus it on what the user named. For a blind review, give the requirements, target revision,

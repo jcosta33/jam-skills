@@ -1,8 +1,22 @@
 # Jam skills
 
-Use one skill for a single conversational task. For example, ask `$wdyt` to assess a
-proposal or `$sitrep` to check current progress. Invoke each skill by name using your
-client's syntax. Each package includes its instructions and MIT license.
+Give your agent a short cue for the conversation you want. Use `$idk` when you have
+a hunch, `$riff` when an idea has promise, or `$whynot` when you want someone to
+argue the other side.
+
+![One conversation moves from defining a CSV export to exploring a row preview, challenging the cost and deciding to keep filters but defer the preview.](docs/overview.svg)
+
+## Try a cue
+
+Each cue works on its own. Name it explicitly using your client's syntax.
+
+| When you're thinking… | Try… |
+| --- | --- |
+| I know the problem, but the idea is fuzzy. | `$idk People keep copying rows out of reports. What do they need?` |
+| There's something here worth exploring. | `$riff Show how many rows will be exported before I click.` |
+| I want the strongest objection. | `$whynot Argue against adding that preview.` |
+| I doubt the conclusion. | `$srsly Reconsider your recommendation to defer the preview.` |
+| I doubt the premise. | `$yousure Does counting rows actually require a second query?` |
 
 ## Install
 
@@ -15,47 +29,30 @@ npx skills add jcosta33/jam-skills --skill wdyt -g
 
 ## Catalog
 
-| Purpose | Skill | Operation |
-| --- | --- | --- |
-| Understanding | [wdym](skills/wdym/SKILL.md) | Pause and explain your meaning |
-| Understanding | [scout](skills/scout/SKILL.md) | Inspect a target read-only |
-| Understanding | [eli5](skills/eli5/SKILL.md) | Explain from first principles |
-| Understanding | [sowhat](skills/sowhat/SKILL.md) | Explain the impact |
-| Ideation | [idk](skills/idk/SKILL.md) | Develop an unclear idea together |
-| Ideation | [etc](skills/etc/SKILL.md) | Extend a list in kind |
-| Ideation | [riff](skills/riff/SKILL.md) | Creatively develop an idea |
-| Ideation | [whatif](skills/whatif/SKILL.md) | Explore a changed premise |
-| Ideation | [orelse](skills/orelse/SKILL.md) | Offer distinct alternatives |
-| Ideation | [steelman](skills/steelman/SKILL.md) | Make the strongest case for an idea |
-| Judgment | [wdyt](skills/wdyt/SKILL.md) | Judge an open proposal |
-| Judgment | [whynot](skills/whynot/SKILL.md) | Argue against a proposal |
-| Judgment | [advisor](skills/advisor/SKILL.md) | Get a blind second opinion |
-| Judgment | [gaps](skills/gaps/SKILL.md) | Find consequential omissions |
-| Reconsideration | [srsly](skills/srsly/SKILL.md) | Reconsider your last judgment |
-| Reconsideration | [stepback](skills/stepback/SKILL.md) | Question the whole approach |
-| Reconsideration | [yousure](skills/yousure/SKILL.md) | Verify claims against evidence |
-| Reconsideration | [proper](skills/proper/SKILL.md) | Audit and fix shortcuts |
-| Direction | [whatsnext](skills/whatsnext/SKILL.md) | Recommend the next step |
-| Direction | [rearm](skills/rearm/SKILL.md) | Refresh state and resume |
-| Direction | [onward](skills/onward/SKILL.md) | Continue to the stop condition |
-| Communication | [sitrep](skills/sitrep/SKILL.md) | Report live status |
-| Communication | [tldr](skills/tldr/SKILL.md) | Summarize decision essentials |
-| Communication | [recap](skills/recap/SKILL.md) | Recover decisions and open questions |
-| Communication | [handoff](skills/handoff/SKILL.md) | Brief a successor |
+| I want to… | Choose a skill |
+| --- | --- |
+| Understand | [wdym](skills/wdym/SKILL.md) clarify a phrase · [fanout](skills/fanout/SKILL.md) inspect without editing · [eli5](skills/eli5/SKILL.md) start from first principles · [sowhat](skills/sowhat/SKILL.md) explain the impact |
+| Develop an idea | [idk](skills/idk/SKILL.md) find the shape · [etc](skills/etc/SKILL.md) extend a list · [riff](skills/riff/SKILL.md) explore an idea · [whatif](skills/whatif/SKILL.md) change a premise |
+| Compare options | [orelse](skills/orelse/SKILL.md) find alternatives · [steelman](skills/steelman/SKILL.md) make the best case · [whynot](skills/whynot/SKILL.md) argue against |
+| Get a judgment | [wdyt](skills/wdyt/SKILL.md) assess a proposal · [secondopinion](skills/secondopinion/SKILL.md) seek a blind second opinion · [gaps](skills/gaps/SKILL.md) find omissions |
+| Take another look | [srsly](skills/srsly/SKILL.md) reconsider · [stepback](skills/stepback/SKILL.md) rethink the approach · [yousure](skills/yousure/SKILL.md) verify claims |
+| Move forward | [whatsnext](skills/whatsnext/SKILL.md) choose the next step · [catchup](skills/catchup/SKILL.md) refresh and resume · [onward](skills/onward/SKILL.md) continue to the agreed stopping point |
+| Catch up | [sitrep](skills/sitrep/SKILL.md) check live status · [tldr](skills/tldr/SKILL.md) get the essentials · [recap](skills/recap/SKILL.md) recover decisions · [handoff](skills/handoff/SKILL.md) brief a successor |
 
-## Invocation
-
-Name a skill explicitly using your client's syntax. For example, use `$idk`
-to explore a vague idea, `$etc` to extend a list or `$riff` to explore a promising idea.
-Use `$srsly` to reconsider a judgment and `$yousure` to verify the underlying facts.
+<details>
+<summary>How manual invocation works across clients</summary>
 
 Each package requests manual invocation through
 [Claude Code frontmatter](https://code.claude.com/docs/en/skills#control-who-invokes-a-skill)
 and [Codex policy](https://developers.openai.com/codex/skills/).
 Descriptions stay short for clients that list them. Clients that ignore both
-settings may expose the skill or load it automatically. The opening instruction
-is an advisory fallback. For strict invisibility, keep packages outside a
+settings may expose the skill or load it automatically. For strict invisibility,
+keep packages outside a
 client's discovery paths until you verify its behavior.
+
+Each package includes its own instructions and MIT license.
+
+</details>
 
 ## Verify
 

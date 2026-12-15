@@ -1,12 +1,10 @@
 ---
 name: wdym
-description: Manual only. Pause and explain your meaning.
+description: Pause and explain your meaning.
 disable-model-invocation: true
 ---
 
 # What do you mean?
-
-Use only when the user explicitly invokes wdym by name. Otherwise stop.
 
 Pause the underlying task throughout clarification. Infer the referent from the preceding exchange first. If materially different plausible readings remain, use the decision route below to choose among them; explain supported points while waiting when useful.
 

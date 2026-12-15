@@ -29,6 +29,8 @@ with tempfile.TemporaryDirectory() as tmp:
     if 'visible-control/SKILL.md' not in prompt:
         raise SystemExit('Inconclusive: Codex did not list the visible control')
     for name in IDS:
-        if f'/{name}/SKILL.md' in prompt or f'explicitly invokes {name} by name' in prompt:
+        skill = (dest / name / 'SKILL.md').read_text()
+        description = skill.split('description: ', 1)[1].splitlines()[0]
+        if f'/{name}/SKILL.md' in prompt or description in prompt:
             raise SystemExit(f'Unexpected skill in initial prompt: {name}')
     print(f'PASS: visible control and {len(IDS)} hidden Jam skills in the initial Codex prompt')

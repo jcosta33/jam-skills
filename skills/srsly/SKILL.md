@@ -1,12 +1,10 @@
 ---
 name: srsly
-description: Manual only. Reconsider your last judgment.
+description: Reconsider your last judgment.
 disable-model-invocation: true
 ---
 
 # Seriously?
-
-Use only when the user explicitly invokes srsly by name. Otherwise stop.
 
 Pause the disputed action. Identify what you just claimed, chose or did. Compare
 it with the user's intent, constraints and the evidence available at the time.

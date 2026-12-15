@@ -1,12 +1,10 @@
 ---
 name: sitrep
-description: Manual only. Report live status.
+description: Report live status.
 disable-model-invocation: true
 ---
 
 # Sitrep
-
-Use only when the user explicitly invokes sitrep by name. Otherwise stop.
 
 Report from artifacts (fresh git, GitHub, CI, test, and file state), not from memory or from a
 claim that something is done. Essentials only:

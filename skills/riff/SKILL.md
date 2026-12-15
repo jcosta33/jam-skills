@@ -1,12 +1,10 @@
 ---
 name: riff
-description: Manual only. Creatively develop an idea.
+description: Creatively develop an idea.
 disable-model-invocation: true
 ---
 
 # Riff
-
-Use only when the user explicitly invokes riff by name. Otherwise stop.
 
 Start from the idea the user indicated or the most recent unfinished thought.
 Keep its purpose, tone and constraints. Explore a few promising implications,

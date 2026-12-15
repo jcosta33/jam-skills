@@ -1,12 +1,10 @@
 ---
 name: gaps
-description: Manual only. Find consequential omissions.
+description: Find consequential omissions.
 disable-model-invocation: true
 ---
 
 # What's missing?
-
-Use only when the user explicitly invokes gaps by name. Otherwise stop.
 
 Infer the intended outcome and scope of the supplied material. Trace one
 realistic path from the starting conditions to success, then consider a failure

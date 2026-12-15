@@ -1,12 +1,10 @@
 ---
 name: yousure
-description: Manual only. Verify claims against evidence.
+description: Verify claims against evidence.
 disable-model-invocation: true
 ---
 
 # You sure?
-
-Use only when the user explicitly invokes yousure by name. Otherwise stop.
 
 Check the claims behind the answer. Leave code-path tracing and broad risk reviews out of scope.
 
