@@ -1,22 +1,23 @@
 # Jam skills
 
-Give your agent a short cue for the conversation you want. Use `$idk` when you have
-a hunch, `$riff` when an idea has promise, or `$whynot` when you want someone to
-argue the other side.
+Jam gives you short cues to steer an agent mid-conversation. Keep the same
+idea on the table and ask the agent to develop it, challenge it or make a
+recommendation. Each cue works on its own.
 
-![One conversation moves from defining a CSV export to exploring a row preview, challenging the cost and deciding to keep filters but defer the preview.](docs/overview.svg)
+![For the same rewind button proposal, idk clarifies intent, riff imagines a gesture, whynot identifies a risk and wdyt recommends a first version.](docs/overview.svg)
 
 ## Try a cue
 
-Each cue works on its own. Name it explicitly using your client's syntax.
+Use your client's syntax to name a skill. Once you've discussed an idea,
+a cue on its own can refer to the conversation so far.
 
-| When you're thinking… | Try… |
-| --- | --- |
-| I know the problem, but the idea is fuzzy. | `$idk People keep copying rows out of reports. What do they need?` |
-| There's something here worth exploring. | `$riff Show how many rows will be exported before I click.` |
-| I want the strongest objection. | `$whynot Argue against adding that preview.` |
-| I doubt the conclusion. | `$srsly Reconsider your recommendation to defer the preview.` |
-| I doubt the premise. | `$yousure Does counting rows actually require a second query?` |
+| If you’re thinking… | Try… | What you get back |
+| --- | --- | --- |
+| Is there another way? | `$orelse` | Alternatives with different tradeoffs. |
+| What did we overlook? | `$gaps` | Missing pieces, why they matter and how to address them. |
+| I doubt that recommendation. | `$srsly` | A fresh look at the reasoning and a correction or defense. |
+| Is that claim actually true? | `$yousure` | A check of the underlying claims against sources or commands. |
+| What did we decide? | `$recap` | Decisions, reasons and open questions. |
 
 ## Install
 
