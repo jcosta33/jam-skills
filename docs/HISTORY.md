@@ -48,3 +48,9 @@ during inspection, so Jam retired `proper`.
 This replaces the earlier body guard. Clients select a skill before reading its
 instructions. Keep the description short, set both native controls and start
 the body with the task. Clients that ignore those controls may still suggest skills.
+
+## Model choice for second opinions
+
+`secondopinion` chooses the advisor's model by the difficulty of the decision and
+never selects the host's top tier unless the user asks. A GitHub workflow now runs
+the catalog check on pull requests and on main.
