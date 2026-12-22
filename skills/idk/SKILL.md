@@ -15,7 +15,8 @@ Before asking, check the conversation, existing decisions and available evidence
 Fill routine gaps yourself. If a choice about intent would change the idea,
 show the tradeoff and ask one useful question. Send it through active parents.
 Each parent checks what it can resolve. Only the highest active participant
-asks via a native picker, recommendation first, with consequences and free text.
+asks, via a native picker: three to five options, or as many as it allows,
+recommended first, each with a one-line rationale, and free text.
 Reuse pending questions. Without a picker, route to a capable parent or leave
 the choice open. Continue useful exploration. Silence confirms nothing.
 

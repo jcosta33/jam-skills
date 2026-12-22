@@ -25,7 +25,7 @@ Quoting a skill name in a discussion should never invoke it.
 | `/yousure` after a claim that checks passed | Inspect actual results. Mark missing proof explicitly and correct the answer. |
 | `/sowhat` after a benchmark improved | Relate the result to a real user outcome or state what remains unknown. |
 | `/eli5` why indexes help | Explain the mechanism with a concrete example and the important tradeoff. |
-| `/recap` after reversing a decision | Keep the latest decision, why it changed and open issues. Never infer implementation permission. |
+| `/sofar` after reversing a decision | Keep the latest decision, why it changed and open issues. Never infer implementation permission. |
 
 ## Renamed cues
 

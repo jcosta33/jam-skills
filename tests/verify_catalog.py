@@ -6,7 +6,7 @@ import shutil
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-IDS = set('wdym fanout eli5 sowhat idk etc riff whatif orelse steelman wdyt whynot secondopinion gaps srsly stepback yousure whatsnext catchup onward sitrep tldr recap handoff'.split())
+IDS = set('wdym fanout eli5 sowhat idk etc riff whatif orelse steelman wdyt whynot secondopinion gaps srsly stepback yousure whatsnext catchup onward sitrep tldr sofar handoff'.split())
 EXPECTED = {'SKILL.md', 'agents/openai.yaml', 'LICENSE'}
 
 def check_package(package, name):
