@@ -69,3 +69,20 @@ full version is `consult` in composition-skills, which can start on its own.
 
 `stepback` rebuilds only when the user picks that option, and keeps the old version
 recoverable. `sitrep` gives an ETA only when there is a basis for one.
+
+## Handoffs from the record
+
+`handoff` now writes from the record instead of condensing an earlier summary, and copies
+limits, holds and permissions word for word. Two 2026 preprints prompted this:
+
+- [Agents Cannot Hand Over What They Have Not Yet Understood](https://arxiv.org/abs/2611.18642).
+  Eight agents in a row each inherited a 300-character note. With gpt-6.1-sol on 56 small game
+  worlds, writing each note from the full record scored 4.16 of 5, against 3.77 when each writer
+  saw only the note before it. One agent that kept its whole history scored 4.41.
+- [Facts Without Rules](https://arxiv.org/abs/2608.29028). In 36 synthetic scenarios, squeezing a
+  handoff to 25 words kept nearly all the facts but only about 57% of the markers saying how they
+  may be used. Vague wording leaked in 73% and 50% of cases on two models. Explicit limits kept
+  leaks under 15%.
+
+Both used synthetic tasks. Applying them to coding handoffs is our inference, and the changed
+skill has not been tested.
