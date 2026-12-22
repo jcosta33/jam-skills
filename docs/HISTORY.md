@@ -54,3 +54,9 @@ the body with the task. Clients that ignore those controls may still suggest ski
 `secondopinion` chooses the advisor's model by the difficulty of the decision and
 never selects the host's top tier unless the user asks. A GitHub workflow now runs
 the catalog check on pull requests and on main.
+
+## Shorter rules for asking
+
+The skills that may ask a question now carry a short version of the decision rules:
+settle first, then a picker with three to five options and a rationale for each. The
+full version is `settle` in composition-skills, which can start on its own.

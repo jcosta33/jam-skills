@@ -12,10 +12,12 @@ nearest active parent evidence, alternatives, consequences and a recommendation.
 parent independently checks the evidence, resolves choices evidence can settle within its
 authority, and forwards only if still unresolved and material, skipping absent roles. Lower
 participants do not ask the user. Only the highest active participant opens a native picker,
-recommendation first and free text allowed. Do not repeat a pending question; continue independent
+with three to five options or as many as it allows, recommendation first, a one-line rationale
+for each, and free text allowed. Do not repeat a pending question; continue independent
 authorized work where the skill permits. If no picker is available, route to a capable parent or
 report the exact pending decision; never infer approval from silence or a default selection.
-Maintain applicable decision instructions in each individual skill rather than a shared dependency.
+Keep a short version of these rules in each skill that may ask, rather than a shared dependency.
+The full version is `settle` in composition-skills.
 
 Run `python3 tests/verify_catalog.py` and `git diff --check` for catalog changes. Check the
 motivating behavior and report the evidence and limits. Preserve historical records and record new

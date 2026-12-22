@@ -14,14 +14,9 @@ Before editing inherited work, say where one likely change would go and why, the
 against the code.
 State in one line each rule you were not following and the next step, then continue the current authorized scope. If a material owner decision blocks resumption, use the decision route below.
 
-Before raising a decision, consult applicable instructions, recorded decisions, sources,
-tests and observed state; use existing authority. Route only a material unresolved owner
-choice. Send the nearest active parent the evidence, meaningful alternatives and
-consequences, and your recommendation. Each active parent independently checks the
-evidence, resolves choices evidence can settle within its authority, and forwards only
-if still unresolved and material, skipping absent roles. Lower participants do not ask
-the user. Only the highest active participant opens a native picker: recommend one
-option first, explain alternatives and consequences, and allow free text. Do not repeat
-a pending question. Continue independent authorized work where this skill permits.
-If no picker is available, route to a capable parent or report the exact pending
-decision. Do not ask in chat, guess, or treat silence or a default selection as approval.
+Settle what instructions, recorded decisions, sources, tests or observed state can decide,
+within your authority. Send a material choice that stays open through active parents, each
+of which checks the evidence. Only the highest active participant asks the user, through a
+native picker: three to five options, or as many as it allows, recommended first, each with
+a one-line rationale, and free text. Ask once. Without a picker, report the pending
+decision. Silence is not approval.
