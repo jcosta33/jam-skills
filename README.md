@@ -17,7 +17,7 @@ a cue on its own can refer to the conversation so far.
 | What did we overlook? | `/gaps` | Missing pieces, why they matter and how to address them. |
 | I doubt that recommendation. | `/srsly` | A fresh look at the reasoning and a correction or defense. |
 | Is that claim actually true? | `/yousure` | A check of the underlying claims against sources or commands. |
-| What did we decide? | `/recap` | Decisions, reasons and open questions. |
+| What did we decide? | `/sofar` | Decisions, reasons and open questions. |
 
 ## Install
 
@@ -38,7 +38,7 @@ npx skills add jcosta33/jam-skills --skill wdyt -g
 | Get a judgment | [wdyt](skills/wdyt/SKILL.md) assess a proposal · [secondopinion](skills/secondopinion/SKILL.md) seek a blind second opinion · [gaps](skills/gaps/SKILL.md) find omissions |
 | Take another look | [srsly](skills/srsly/SKILL.md) reconsider · [stepback](skills/stepback/SKILL.md) rethink the approach · [yousure](skills/yousure/SKILL.md) verify claims |
 | Move forward | [whatsnext](skills/whatsnext/SKILL.md) choose the next step · [catchup](skills/catchup/SKILL.md) refresh and resume · [onward](skills/onward/SKILL.md) continue to the agreed stopping point |
-| Catch up | [sitrep](skills/sitrep/SKILL.md) check live status · [tldr](skills/tldr/SKILL.md) get the essentials · [recap](skills/recap/SKILL.md) recover decisions · [handoff](skills/handoff/SKILL.md) brief a successor |
+| Catch up | [sitrep](skills/sitrep/SKILL.md) check live status · [tldr](skills/tldr/SKILL.md) get the essentials · [sofar](skills/sofar/SKILL.md) recover decisions · [handoff](skills/handoff/SKILL.md) brief a successor |
 
 <details>
 <summary>How manual invocation works across clients</summary>

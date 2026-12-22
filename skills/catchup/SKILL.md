@@ -14,9 +14,9 @@ Before editing inherited work, say where one likely change would go and why, the
 against the code.
 State in one line each rule you were not following and the next step, then continue the current authorized scope. If a material owner decision blocks resumption, use the decision route below.
 
-Settle what instructions, recorded decisions, sources, tests or observed state can decide,
-within your authority. Send a material choice that stays open through active parents, each
-of which checks the evidence. Only the highest active participant asks the user, through a
+Choose for the user only when an instruction, a recorded decision or a verified fact rules out
+every other option, and say so. Evidence never replaces permission. Send any other material
+choice through active parents, each of which checks the evidence. Only the highest active participant asks the user, through a
 native picker: three to five options, or as many as it allows, recommended first, each with
 a one-line rationale, and free text. Ask once. Without a picker, report the pending
 decision. Silence is not approval.

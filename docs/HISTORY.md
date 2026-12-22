@@ -58,5 +58,9 @@ the catalog check on pull requests and on main.
 ## Shorter rules for asking
 
 The skills that may ask a question now carry a short version of the decision rules:
-settle first, then a picker with three to five options and a rationale for each. The
-full version is `settle` in composition-skills, which can start on its own.
+check the evidence first, then a picker with three to five options and a rationale for each. The
+full version is `consult` in composition-skills, which can start on its own.
+
+## So far
+
+`recap` became `sofar`, because Claude Code has its own `/recap` command.

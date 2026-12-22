@@ -1,10 +1,10 @@
 ---
-name: recap
+name: sofar
 description: Recover decisions and open questions.
 disable-model-invocation: true
 ---
 
-# Recap
+# So far
 
 Reconstruct the discussion from the available conversation. Follow changes of
 mind and let each later decision supersede its predecessor. Retain a reversal

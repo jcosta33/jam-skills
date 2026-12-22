@@ -17,7 +17,7 @@ for each, and free text allowed. Do not repeat a pending question; continue inde
 authorized work where the skill permits. If no picker is available, route to a capable parent or
 report the exact pending decision; never infer approval from silence or a default selection.
 Keep a short version of these rules in each skill that may ask, rather than a shared dependency.
-The full version is `settle` in composition-skills.
+The full version is `consult` in composition-skills.
 
 Run `python3 tests/verify_catalog.py` and `git diff --check` for catalog changes. Check the
 motivating behavior and report the evidence and limits. Preserve historical records and record new
