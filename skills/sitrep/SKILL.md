@@ -13,6 +13,7 @@ claim that something is done. Essentials only:
 - In flight: what is running now and who owns it.
 - Missing: what remains before the goal is met, and any blocker.
 - Promises: each earlier "I will", marked done, or dropped and why.
-- ETA as a range, and one line on how this serves the broader goal.
+- ETA as a range, only when there is a basis for one. Otherwise name what it depends on.
+- Goal: one line on how this serves the broader goal.
 
 Report decisions and unknowns without soliciting answers.

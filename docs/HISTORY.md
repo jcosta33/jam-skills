@@ -64,3 +64,8 @@ full version is `consult` in composition-skills, which can start on its own.
 ## So far
 
 `recap` became `sofar`, because Claude Code has its own `/recap` command.
+
+## Second audit
+
+`stepback` rebuilds only when the user picks that option, and keeps the old version
+recoverable. `sitrep` gives an ETA only when there is a basis for one.
