@@ -8,8 +8,8 @@ recommendation. Each cue works on its own.
 
 ## Try a cue
 
-Use your client's syntax to name a skill. Once you've discussed an idea,
-a cue on its own can refer to the conversation so far.
+Start a skill by name, such as `/wdyt` in Claude Code or `$wdyt` in Codex. Once
+you've discussed an idea, a cue on its own can refer to the conversation so far.
 
 | If you’re thinking… | Try… | What you get back |
 | --- | --- | --- |
@@ -27,6 +27,8 @@ Install the catalog globally or pick one skill.
 npx skills add jcosta33/jam-skills -g
 npx skills add jcosta33/jam-skills --skill wdyt -g
 ```
+
+Run `npx skills update -g` later to get new versions.
 
 ## Catalog
 
@@ -62,11 +64,12 @@ package copies. Use the [picker scenarios](tests/picker-scenarios.md) to check b
 in a client. With the Codex CLI installed, run `python3 -B tests/check_codex_visibility.py`
 to check the initial skill list in a disposable home. See [history](docs/HISTORY.md) for provenance and [LICENSE](LICENSE) for terms.
 
-## Related catalogs
+## Related projects
 
-Each catalog works independently.
+Each project works independently.
 
-| Catalog | Use | Install |
+| Project | Use | Install |
 | --- | --- | --- |
 | [composition-skills](https://github.com/jcosta33/composition-skills) | Repeatable procedures for design, review and coordinating agents. | `npx skills add jcosta33/composition-skills -g` |
 | [corpus-skills](https://github.com/jcosta33/corpus-skills) | Durable Markdown specs, audits, research and epics. | `npx skills add jcosta33/corpus-skills -g` |
+| [tracks-cli](https://github.com/jcosta33/tracks-cli) | A CLI that takes a change from an isolated Git worktree through review to merge. | [Build from source](https://github.com/jcosta33/tracks-cli#build-and-set-up) |
